@@ -156,6 +156,23 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			batonpass: ["9M"], 
 		},
 	},
+	chiropsy:{
+		learnset:{
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"], 
+		},
+	},
 	metalopod:{
 		learnset:{
 			//BUG
