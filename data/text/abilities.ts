@@ -2340,8 +2340,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "This Pokemon's Water type moves have their power multiplied by 1.5.",
 		shortDesc: "This Pokemon's Water type moves have 1.5x power."
 	},
-	migraine: {
-		name: "Migraine",
+	megamind: {
+		name: "Mega Mind",
 		desc: "This Pokemon's Special Attack is multiplied by 1.5 and the accuracy of its special attacks is multiplied by 0.8.",
 		shortDesc: "This Pokemon's Sp.Attack is 1.5x and accuracy of its special attacks is 0.8x.",
 	},

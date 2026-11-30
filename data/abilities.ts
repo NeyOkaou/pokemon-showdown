@@ -5784,7 +5784,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		rating: 2,
 		num: -68,
 	},
-	migraine: {
+	megamind: {
 		// This should be applied directly to the stat as opposed to chaining with the others
 		onModifySpAPriority: 5,
 		onModifySpA(spa) {
@@ -5797,7 +5797,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			}
 		},
 		flags: {},
-		name: "Migraine",
+		name: "Mega Mind",
 		rating: 3.5,
 		num: -55,
 	},
