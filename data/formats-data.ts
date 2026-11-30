@@ -377,9 +377,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "NFE",
 	},
 	ohhaerk : {
-		tier: "OU",
-		doublesTier: "DUber",
-		natDexTier: "OU",
+		tier: "Illegal"
 	},
 	bermudine: {
 		tier: "OU",
@@ -422,17 +420,13 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "LC",
 	},
 	meragaz: {
-		tier: "AG",
-		doublesTier: "DOU",
-		natDexTier: "OU",
+		tier: "Illegal"
 	},
 	putraven: {
 		tier: "LC",
 	},
 	necrovoris: {
-		tier: "AG",
-		doublesTier: "DUber",
-		natDexTier: "OU",
+		tier: "Illegal"
 	},
 	sheruran: {
 		tier: "LC",
@@ -522,8 +516,6 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	frostbelum: {
 		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "OU",
 	},
 	"permalun": {
 		tier: "Illegal",
@@ -539,24 +531,16 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	"mementos": {
 		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "OU",
 	},
 	"glamocles": {
 		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "OU",
 	},
 	//MOOD GEN 2
 	"kumatora": {
 		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "OU",
 	},
 	"tongshi": {
 		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "OU",
 	},
 	//END MOODMON
 
