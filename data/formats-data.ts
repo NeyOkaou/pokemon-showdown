@@ -243,7 +243,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	bisorgue:{
 		tier: "Uber",
 		doublesTier: "DOU",
-		natDexTier: "OU",
+		natDexTier: "Uber",
 	},
 	yukigori:{
 		tier: "OU",
@@ -507,7 +507,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	denkigan: {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "Uber",
+		natDexTier: "OU",
 	},
 	protyra: {
 		tier: "LC",
@@ -518,7 +518,45 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	"0mecatyra": {
 		tier: "OU",
 		doublesTier: "DOU",
-		natDexTier: "Uber",
+		natDexTier: "OU",
+	},
+	frostbelum: {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
+	"permalun": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
+	"makandido": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "Illegal",// a retirer 
+		//isNonstandard: "CAP",
+		//tier: "CAP",
+	},
+	"mementos": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
+	"glamocles": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
+	//MOOD GEN 2
+	"kumatora": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
+	},
+	"tongshi": {
+		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	//END MOODMON
 
@@ -6219,10 +6257,7 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		isNonstandard: "CAP",
 		tier: "CAP"
 	},
-	frostbelum: {
-		isNonstandard: "CAP",
-		tier: "Illegal",
-	},
+	
 	//MOODFUN
 	yhvh: {
 		isNonstandard: "MOOD Fun",
