@@ -1058,7 +1058,7 @@
             "species": "Hippogre",
             "weight": 10,
             "moves": [
-                ["Earthquake","High Horsepower"],
+                ["Earthquake","Headlong Rush"],
                 ["Gunk Shot","Poison Jab"],
                 ["Curse"],
                 ["Slack Off"]
@@ -1073,7 +1073,7 @@
             "species": "Hippogre",
             "weight": 10,
             "moves": [
-                ["Earthquake","High Horsepower"],
+                ["Earthquake","Headlong Rush"],
                 ["Gunk Shot","Poison Jab"],
                 ["Curse"],
                 ["Slack Off"]
@@ -1103,7 +1103,7 @@
             "species": "Hippogre",
             "weight": 5,
             "moves": [
-                ["Earthquake"],
+                ["Earthquake","Headlong Rush"],
                 ["Gunk Shot"],
                 ["Super Power","Playrough"],
                 ["Crunch"]
@@ -1118,7 +1118,7 @@
             "species": "Hippogre",
             "weight": 5,
             "moves": [
-                ["Earthquake"],
+                ["Earthquake","Headlong Rush"],
                 ["Gunk Shot"],
                 ["Super Power","Playrough"],
                 ["Crunch"]

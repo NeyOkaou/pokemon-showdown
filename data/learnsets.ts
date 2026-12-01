@@ -180,6 +180,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			//DARK
 			brutalswing: ["9M"],
 			knockoff: ["9M"],
+			pursuit: ["9M"],
 			taunt: ["9M"],
 			assurance: ["9M"],
 			//FAIRY
@@ -9224,6 +9225,7 @@ woopeel:{
 			watersport: ["9M"],
 			//grass
 			worryseed: ["9M"],
+			//jungleslop: ["9M"],
 			chloroblast: ["9M"],
 			woodhammer: ["9M"],
 			vinewhip: ["9M"],
