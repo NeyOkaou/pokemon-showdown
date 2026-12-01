@@ -215,7 +215,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			swordsdance: ["9M"],
 			swift: ["9M"],
 			stomp: ["9M"],
-			smockscreen: ["9M"],
+			smokescreen: ["9M"],
 			sharpen: ["9M"],
 			guillotine: ["9M"],
 			fakeout: ["9M"],
