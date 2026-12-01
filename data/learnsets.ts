@@ -277,7 +277,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			//GHOST
 			astonish: ["9M"],
 			destinybond: ["9M"],
-			bittermalice: ["9M"],
+			infernalparade: ["9M"],
 			lastrespects: ["9M"],
 			nightshade: ["9M"],
 			shadowball: ["9M"],
