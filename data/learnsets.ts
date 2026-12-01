@@ -175,6 +175,62 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	tongshi:{
 		learnset:{
+			//Bug
+			pounce: ["9M"],
+			//DARK
+			brutalswing: ["9M"],
+			knockoff: ["9M"],
+			taunt: ["9M"],
+			assurance: ["9M"],
+			//FAIRY
+			charm: ["9M"],
+			babydolleyes: ["9M"],
+			playrough: ["9M"],
+			//Fying
+			bounce: ["9M"],
+			//FIGHTING
+			armthrust: ["9M"],
+			brickbreak: ["9M"],
+			circlethrow: ["9M"],
+			rocksmash: ["9M"],
+			poweruppunch: ["9M"],
+			stormthrow: ["9M"],
+			forcepalm: ["9M"],
+			lowsweep: ["9M"],
+			wakeupslap: ["9M"],
+			jumpkick: ["9M"],
+			highjumpkick: ["9M"],
+			seismictoss: ["9M"],
+			//GHOST
+			lick: ["9M"],
+			shadowsneak: ["9M"],
+			peekaboo: ["9M"],
+			shadowclaw: ["9M"],
+			//GRUOND
+			spikes: ["9M"],
+			//POISON
+			poisonjab: ["9M"],
+			//NORMAL
+			whirlwind: ["9M"],
+			swordsdance: ["9M"],
+			swift: ["9M"],
+			stomp: ["9M"],
+			smockscreen: ["9M"],
+			sharpen: ["9M"],
+			guillotine: ["9M"],
+			fakeout: ["9M"],
+			followme: ["9M"],
+			encore: ["9M"],
+			doubleslap: ["9M"],
+			//ROCK
+			rocktomb: ["9M"],
+			rockslide: ["9M"],
+			//PSYCHIC
+			wonderroom: ["9M"],
+			trick: ["9M"],
+			agility: ["9M"],
+			//STEEL
+			metalclaw: ["9M"],
 			//general moves
 			protect: ["9M"],
 			frustration: ["9M"],
@@ -219,7 +275,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			astonish: ["9M"],
 			destinybond: ["9M"],
 			bittermalice: ["9M"],
-			lastrespect: ["9M"],
+			lastrespects: ["9M"],
 			nightshade: ["9M"],
 			shadowball: ["9M"],
 			shadowbone: ["9M"],
@@ -230,7 +286,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			icywind: ["9M"],
 			//Psychic
 			extrasensory: ["9M"],
-			futursight: ["9M"],
+			futuresight: ["9M"],
 			//STEEL
 			irontail: ["9M"],
 			//NOR;AL
