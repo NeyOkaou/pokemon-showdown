@@ -173,6 +173,86 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			batonpass: ["9M"], 
 		},
 	},
+	tongshi:{
+		learnset:{
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"], 
+		},
+	},
+	mementos:{
+		learnset:{
+			//BUG
+			bugbuzz: ["9M"],
+			stringshot: ["9M"],
+			strugglebug: ["9M"],
+			uturn: ["9M"],
+			infestation: ["9M"],
+			lunge: ["9M"],
+			quiverdance: ["9M"],
+			ragepowder: ["9M"],
+			skittersmack: ["9M"],
+			silverwind: ["9M"],
+			//DARK
+			darkpulse: ["9M"],
+			memento: ["9M"],
+			pursuit: ["9M"],
+			//FAIRY
+			moonlight: ["9M"],
+			//FLYING
+			airslash: ["9M"],
+			aircutter: ["9M"],
+			fly: ["9M"],
+			gust: ["9M"],
+			tailwind: ["9M"],
+			//GHOST
+			astonish: ["9M"],
+			destinybond: ["9M"],
+			bittermalice: ["9M"],
+			lastrespect: ["9M"],
+			nightshade: ["9M"],
+			shadowball: ["9M"],
+			shadowbone: ["9M"],
+			shadowsneak: ["9M"],
+			soulblast: ["9M"],
+			peekaboo: ["9M"],
+			//ICE
+			icywind: ["9M"],
+			//Psychic
+			extrasensory: ["9M"],
+			futursight: ["9M"],
+			//STEEL
+			irontail: ["9M"],
+			//NOR;AL
+			scaryface: ["9M"],
+			mindreader: ["9M"],
+			meanlook: ["9M"],
+			harden: ["9M"],
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"], 
+		},
+	},
 	metalopod:{
 		learnset:{
 			//BUG
