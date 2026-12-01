@@ -265,9 +265,12 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			pursuit: ["9M"],
 			//FAIRY
 			moonlight: ["9M"],
+			//GRASS
+			sleeppowder: ["9M"],
 			//FLYING
 			airslash: ["9M"],
 			aircutter: ["9M"],
+			hurricane: ["9M"],
 			fly: ["9M"],
 			gust: ["9M"],
 			tailwind: ["9M"],
