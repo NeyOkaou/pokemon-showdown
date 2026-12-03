@@ -22264,7 +22264,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		num: -105,
 		accuracy: 100,
 		basePower: 120,
-		category: "Physical",
+		category: "Special",
 		name: "Brain Freeze",
 		pp: 15,
 		priority: 0,
