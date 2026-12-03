@@ -721,6 +721,88 @@
         }
       ]
     },
+
+    "glacynapse": {
+      "weight": 50,
+      "sets": [
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Zen Headbutt"],
+                ["Close Combat"],
+                ["Mach Punch"],
+                ["Bullet Punch"]
+            ],
+            "item": ["Choice Band"],
+            "nature": "Jolly",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neuroforce"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Zen Headbutt"],
+                ["Drain Punch"],
+                ["Knock Off"],
+                ["Bulk Up"]
+            ],
+            "item": ["Expert Belt"],
+            "nature": "Jolly",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neuroforce"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Zen Headbutt"],
+                ["Close Combat"],
+                ["Knock Off"],
+                ["Iron Head","Ice Punch","Supercell Slam"]
+            ],
+            "item": ["Choice Scarf"],
+            "nature": "Jolly",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neuroforce"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Iron Head","Break the Ice","Supercell Slam"],
+                ["Close Combat"],
+                ["Zen Headbutt"],
+                ["Knock Off"]
+            ],
+            "item": ["Psychic Gem","White Herb"],
+            "nature": "Adamant",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unburden"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 10,
+            "moves": [
+                ["Brain Damage"],
+                ["Close Combat"],
+                ["Zen Headbutt"],
+                ["Knock Off"]
+            ],
+            "item": ["White Herb"],
+            "nature": "Adamant",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unburden"]
+        }
+      ]
+    },
+
     "psychobat": {
       "weight": 50,
       "sets": [
@@ -1574,8 +1656,8 @@
             "weight": 20,
             "moves": [
                 ["Will-O-Wisp"],
-                ["Hex"],
-                ["Calm Mind"],
+                ["Hex","Shadow Ball"],
+                ["Calm Mind","Peek-A-Boo"],
                 ["Thunder Cage"]
             ],
             "item": ["Leftovers"],

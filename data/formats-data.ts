@@ -272,7 +272,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "Illegal"
 	},
 	glacynapse:{
-		tier: "Illegal"
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	lilichen:{
 		tier: "LC",
