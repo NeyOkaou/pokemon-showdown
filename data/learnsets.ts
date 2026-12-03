@@ -9225,7 +9225,6 @@ woopeel:{
 			watersport: ["9M"],
 			//grass
 			worryseed: ["9M"],
-			//jungleslop: ["9M"],
 			chloroblast: ["9M"],
 			woodhammer: ["9M"],
 			vinewhip: ["9M"],
