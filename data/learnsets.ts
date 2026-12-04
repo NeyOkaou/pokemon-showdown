@@ -8320,8 +8320,10 @@ woopeel:{
 			//fighting
 			brickbreak: ["9M"],
 			finalgambit: ["9M"],
+			upperhand: ["9M"],
 			doublekick: ["9M"],
 			drainpunch: ["9M"],
+			submission: ["9M"],
 			dynamicpunch: ["9M"],
 			focuspunch: ["9M"],
 			machpunch: ["9M"],

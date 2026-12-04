@@ -751,7 +751,7 @@
             ],
             "item": ["Expert Belt"],
             "nature": "Jolly",
-            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "evs": {"atk": 252, "spd": 252 , "def": 4 },
             "teraType": ["Fairy"],
             "ability": ["Neuroforce"]
         },
@@ -769,6 +769,36 @@
             "evs": {"atk": 252, "spe": 252 , "def": 4 },
             "teraType": ["Fairy"],
             "ability": ["Neuroforce"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Zen Headbutt"],
+                ["Close Combat"],
+                ["Fake Out"],
+                ["Ice Punch","Break the Ice"]
+            ],
+            "item": ["Normal Gem"],
+            "nature": "Adamant",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unburden"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Brain Damage"],
+                ["Submission"],
+                ["Trick"],
+                ["Iron Head","Ice Punch","Supercell Slam"]
+            ],
+            "item": ["Choice Scarf"],
+            "nature": "Jolly",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Reckless"]
         },
         {
             "species": "Glacynapse",
