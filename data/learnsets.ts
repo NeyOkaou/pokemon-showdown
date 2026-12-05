@@ -7738,6 +7738,7 @@ woopeel:{
 				//ELECTRIC
 				charge: ["9M"],
 				chargebeam: ["9M"],
+				electroweb: ["9M"],
 				discharge: ["9M"],
 				thunder: ["9M"],
 				thunderbolt: ["9M"],
@@ -10254,6 +10255,7 @@ woopeel:{
 			sacredsword: ["9M"],
 			counter: ["9M"],
 			revenge: ["9M"],
+			agility: ["9M"],
 			meteorassault: ["9M"],
 			rocksmash: ["9M"],
 			//dark
