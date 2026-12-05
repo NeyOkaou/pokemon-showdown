@@ -10280,7 +10280,7 @@ woopeel:{
 			aerialace: ["9M"],
 			magicalleaf: ["9M"],
 			//ice
-			glacialance: ["9M"],
+			glaciallance: ["9M"],
 			icespinner: ["9M"],
 			iciclecrash: ["9M"],
 			
