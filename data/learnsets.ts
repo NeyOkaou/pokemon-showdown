@@ -10245,6 +10245,17 @@ woopeel:{
 		},
 	glamocles:{
 		learnset:{
+			//BUG
+			furycutter: ["9M"],
+			megahorn: ["9M"],
+			xscissor: ["9M"],
+			//FIGHTING
+			brickbreak: ["9M"],
+			sacredsword: ["9M"],
+			counter: ["9M"],
+			revenge: ["9M"],
+			meteorassault: ["9M"],
+			rocksmash: ["9M"],
 			//dark
 			taunt: ["9M"],
 			faketears: ["9M"],
@@ -10265,8 +10276,14 @@ woopeel:{
 			moonblast: ["9M"],
 			sweetkiss: ["9M"],
 			//ghost
+			//flying
+			aerialace: ["9M"],
 			magicalleaf: ["9M"],
 			//ice
+			glacialance: ["9M"],
+			icespinner: ["9M"],
+			iciclecrash: ["9M"],
+			
 			aurorabeam: ["9M"],
 			auroraveil: ["9M"],
 			blizzard: ["9M"],
@@ -10281,6 +10298,9 @@ woopeel:{
 			powdersnow: ["9M"],
 			snowscape: ["9M"],
 			////steel
+			cut: ["9M"],
+			smartstrike: ["9M"],
+			spikecannon: ["9M"],
 			//water
 			lifedew: ["9M"],
 			waterpulse: ["9M"],
@@ -10298,6 +10318,12 @@ woopeel:{
 			covet: ["9M"],
 			doubleslap: ["9M"],
 			hypervoice: ["9M"],
+			swordsdance: ["9M"],
+			slash: ["9M"],
+			sharpen: ["9M"],
+			lockon: ["9M"],
+			guillotine: ["9M"],
+			focusenergy: ["9M"],
 			echoedvoice: ["9M"],
 			encore: ["9M"],
 			entrainment: ["9M"],
