@@ -21819,7 +21819,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Glamocle\u0300s",
 		types: ["Ice", "Fighting"],
 		gender: "M",
-		baseStats: { hp: 100, atk: 100, def: 100, spa: 100, spd: 100, spe: 100 },
+		baseStats: { hp: 72, atk: 117, def: 107, spa: 60, spd: 57, spe: 107 },
 		abilities: { 0: "Justified", 1: "Defiant", H: "Weak Armor", S: "Keen Eye" },
 		heightm: 1.7,
 		weightkg: 77,
