@@ -10255,6 +10255,8 @@ woopeel:{
 			sacredsword: ["9M"],
 			counter: ["9M"],
 			revenge: ["9M"],
+			throatchop: ["9M"],
+			crosschop: ["9M"],
 			agility: ["9M"],
 			meteorassault: ["9M"],
 			rocksmash: ["9M"],
