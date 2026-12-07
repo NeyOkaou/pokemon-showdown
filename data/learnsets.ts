@@ -405,7 +405,6 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			protect: ["9M"],
 			frustration: ["9M"],
 			doubleteam: ["9M"],
-			facade: ["9M"],
 			rest: ["9M"],
 			attract: ["9M"],
 			round: ["9M"],
