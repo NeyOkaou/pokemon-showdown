@@ -366,7 +366,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			magicroom: ["9M"],
 			lightscreen: ["9M"],
 			reflect: ["9M"],
-			eartquake: ["9M"],
+			earthquake: ["9M"],
 			//ICE 
 			snowspit: ["9M"],
 			breaktheice: ["9M"],
@@ -396,11 +396,12 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			headbutt: ["9M"],
 			facade: ["9M"],
 			bodyslam: ["9M"],
+			doubleedge: ["9M"],
 			hyperbeam: ["9M"],
 			//STEEL
 			irontail: ["9M"],
 			//FIRE
-			slizzyslide: ["9M"],
+			sizzlyslide: ["9M"],
 	//general moves
 			protect: ["9M"],
 			frustration: ["9M"],

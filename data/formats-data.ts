@@ -538,9 +538,13 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	//MOOD GEN 2
 	"kumatora": {
 		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	"tongshi": {
 		tier: "Illegal",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	//END MOODMON
 

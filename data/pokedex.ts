@@ -21807,7 +21807,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Kumatora",
 		types: ["Ice","Electric"],
 		genderRatio: { M: 0.125, F: 0.875 },
-		baseStats: { hp: 100, atk: 100, def: 100, spa: 100, spd: 100, spe: 100 },
+		baseStats: { hp: 101, atk: 125, def: 100, spa: 106, spd: 42, spe: 68 },
 		abilities: { 0: "Galvanize", 1:"Slush Rush", H: "Psychic Surge" }, 
 		heightm: 1.8,
 		weightkg: 125,
