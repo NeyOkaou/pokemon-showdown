@@ -344,8 +344,11 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			brickbreak: ["9M"],
 			bodypress: ["9M"],
 			poweruppunch: ["9M"],
+			earthpower: ["9M"],
 			strength: ["9M"],
 			rocksmash: ["9M"],
+			fireblast: ["9M"],
+			flamethrower: ["9M"],
 			//GHOST
 			curse: ["9M"],
 			lick: ["9M"],
@@ -353,6 +356,8 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			//PSYCHIC
 			psychic: ["9M"],
 			zenheadbutt: ["9M"],
+			healpulse: ["9M"],
+			hypnosis: ["9M"],
 			trickroom: ["9M"],
 			trick: ["9M"],
 			teleport: ["9M"],
