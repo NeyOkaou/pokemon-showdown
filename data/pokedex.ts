@@ -21846,7 +21846,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Makandido",
 		types: ["Water", "Ghost"],
 		genderRatio: { M: 0.25, F: 0.75 },
-		baseStats: { hp: 100, atk: 100, def: 100, spa: 100, spd: 100, spe: 100 },
+		baseStats: { hp: 68, atk: 106, def: 101, spa: 53, spd: 95, spe: 110 },
 		abilities: { 0:"Pickpocket", H: "Cursed Body"},
 		heightm: 2,
 		weightkg: 104,
