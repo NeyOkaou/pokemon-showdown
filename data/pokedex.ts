@@ -21731,7 +21731,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Necrovoris",
 		types: ["Flying","Poison"],
 		gender: "N",
-		baseStats: { hp: 76, atk: 101, def: 65, spa: 76, spd: 116, spe: 105 },
+		baseStats: { hp: 66, atk: 97, def: 65, spa: 76, spd: 116, spe: 100 },
 		abilities: { 0: "Liquid Ooze", 1: "Poison Touch", H: "Toxic Debris" }, 
 		heightm: 1.7,
 		weightkg: 98,
