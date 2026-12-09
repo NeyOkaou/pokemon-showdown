@@ -11357,7 +11357,7 @@ woopeel:{
 			gunkshot: ["9M"],
 			//Psychic
 			
-			heablock: ["9M"],
+			healblock: ["9M"],
 			//ROCK
 			rockblast: ["9M"],
 			steelwing: ["9M"],
