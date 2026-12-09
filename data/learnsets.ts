@@ -11355,6 +11355,8 @@ woopeel:{
 			poisonjab: ["9M"],
 			toxicspikes: ["9M"],
 			gunkshot: ["9M"],
+			taunt: ["9M"],
+			honeclaws: ["9M"],
 			//Psychic
 			
 			healblock: ["9M"],
