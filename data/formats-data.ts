@@ -429,7 +429,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "Illegal"
 	},
 	sheruran: {
-		tier: "LC",
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	sherucroc: {
 		tier: "OU",
@@ -523,11 +525,8 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		natDexTier: "OU",
 	},
 	"makandido": {
-		tier: "Illegal",
-		doublesTier: "DOU",
-		natDexTier: "Illegal",// a retirer 
-		//isNonstandard: "CAP",
-		//tier: "CAP",
+		isNonstandard: "CAP",
+		tier: "CAP",
 	},
 	"mementos": {
 		tier: "Illegal",
