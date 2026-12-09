@@ -426,7 +426,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "LC",
 	},
 	necrovoris: {
-		tier: "Illegal"
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	sheruran: {
 		tier: "OU",
