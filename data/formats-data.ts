@@ -377,7 +377,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "NFE",
 	},
 	ohhaerk : {
-		tier: "Illegal"
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	bermudine: {
 		tier: "OU",
