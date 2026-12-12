@@ -258,7 +258,6 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			//POISON
 			acid: ["9M"],
 			acidarmor: ["9M"],
-			aciddownpour: ["9M"],
 			acidspray: ["9M"],
 			belch: ["9M"],
 			clearsmog: ["9M"],
