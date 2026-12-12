@@ -259,6 +259,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			acid: ["9M"],
 			acidarmor: ["9M"],
 			acidspray: ["9M"],
+			gunkshot: ["9M"],
 			belch: ["9M"],
 			clearsmog: ["9M"],
 			gastroacid: ["9M"],

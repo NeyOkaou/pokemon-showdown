@@ -721,6 +721,56 @@
         }
       ]
     },
+    "necrovoris": {
+      "weight": 50,
+      "sets": [
+        {
+            "species": "Necrovoris",
+            "weight": 20,
+            "moves": [
+                ["Dual Wingbeat"],
+                ["Defog"],
+                ["Roost"],
+                ["Poison Jab"]
+            ],
+            "item": ["Heavy-Duty Boots"],
+            "nature": "Impish",
+            "evs": {"hp": 252, "def": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Poison Touch"]
+        },
+        {
+            "species": "Necrovoris",
+            "weight": 20,
+            "moves": [
+                ["Oblivion Wing"],
+                ["Nasty Plot"],
+                ["Roost"],
+                ["Heat Wave"]
+            ],
+            "item": ["Life Orb"],
+            "nature": "Modest",
+            "evs": {"hp": 252, "spa": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Toxic Debris"]
+        },
+        {
+            "species": "Necrovoris",
+            "weight": 20,
+            "moves": [
+                ["Dual Wingbeat"],
+                ["Hone Claws"],
+                ["Roost"],
+                ["Gunk Shot"]
+            ],
+            "item": ["Heavy-Duty Boots"],
+            "nature": "Jolly",
+            "evs": {"atk": 252, "spe": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Poison Touch"]
+        }
+      ]
+    },
 
     "glacynapse": {
       "weight": 50,
@@ -780,6 +830,21 @@
                 ["Ice Punch","Break the Ice"]
             ],
             "item": ["Normal Gem"],
+            "nature": "Adamant",
+            "evs": {"atk": 252, "spe": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unburden"]
+        },
+        {
+            "species": "Glacynapse",
+            "weight": 20,
+            "moves": [
+                ["Zen Headbutt"],
+                ["Close Combat"],
+                ["Swagger"],
+                ["Mach Punch"]
+            ],
+            "item": ["Mirror Herb"],
             "nature": "Adamant",
             "evs": {"atk": 252, "spe": 252 , "def": 4 },
             "teraType": ["Fairy"],
