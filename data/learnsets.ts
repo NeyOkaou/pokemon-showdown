@@ -173,6 +173,121 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			batonpass: ["9M"], 
 		},
 	},
+	boh:{
+		learnset:{
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"], 
+		},
+	},
+	euark:{
+		learnset:{
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+		},
+	},
+	ohhaerk:{
+		learnset:{
+			//BUG
+			leechlife: ["9M"],
+			//DARK
+			assurance: ["9M"],
+			crunch: ["9M"],
+			taunt: ["9M"],
+			knockoff: ["9M"],
+			//ELECTRIC
+			thunder: ["9M"],
+			thunderpunch: ["9M"],
+			//FIRE
+			fireblast: ["9M"],
+			firepunch: ["9M"],
+			//ICE
+			blizzard: ["9M"],
+			icepunch: ["9M"],
+			//Fighting: ["9M"],
+			drainpunch: ["9M"],
+			brickbreak: ["9M"],
+			seismictoss: ["9M"],
+			//GHOST
+			lick: ["9M"],
+			//GRASS
+			appleacid: ["9M"],
+			syrupbomb: ["9M"],
+			bulletseed: ["9M"],
+			//GROUND
+			boneclub: ["9M"],
+			mudshot: ["9M"],
+			mudbomb: ["9M"],
+			//PSYCHIC
+			amnesia: ["9M"],
+			//NOMRLA
+			yawn: ["9M"],
+			thrash: ["9M"],
+			bodyslam: ["9M"],
+			tackle: ["9M"],
+			splash: ["9M"],
+			screech: ["9M"],
+			scaryface: ["9M"],
+			recycle: ["9M"],
+			rage: ["9M"],
+			leer: ["9M"],
+			meanlook: ["9M"],
+			hyperbeam: ["9M"],
+			followme: ["9M"],
+			helpinghand: ["9M"],
+			covet: ["9M"],
+			//POISON
+			acid: ["9M"],
+			acidarmor: ["9M"],
+			aciddownpour: ["9M"],
+			acidspray: ["9M"],
+			belch: ["9M"],
+			clearsmog: ["9M"],
+			gastroacid: ["9M"],
+			poisonfang: ["9M"],
+			poisonjab: ["9M"],
+			purify: ["9M"],
+			sludge: ["9M"],
+			venomdrench: ["9M"],
+			venoshock: ["9M"],
+			sludgebomb: ["9M"],
+			sludgewave: ["9M"],
+			toxic: ["9M"],
+			//NORMAL
+
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+		}
+	},
 	tongshi:{
 		learnset:{
 			//Bug
