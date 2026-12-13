@@ -7723,8 +7723,8 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 	},
 	brainfreeze: {
 		name: "Brain Freeze",
-		desc: "Has 33% recoil. 10% Chance to Frostbite",
-		shortDesc: "Has 33% recoil. 10% Chance to Frosbite",
+		desc: "This move cannot miss.",
+		shortDesc: "This move cannot miss.",
 	},
 	zippyzap: {
 		name: "Zippy Zap",
