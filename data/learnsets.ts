@@ -8584,7 +8584,7 @@ woopeel:{
 			speedswap: ["9M"],
 			mirrorcoat: ["9M"],
 			gravity: ["9M"],
-			allyswap: ["9M"],
+			allyswitch: ["9M"],
 			//STEEL
 			irondefense: ["9M"],
 			ironhead: ["9M"],
