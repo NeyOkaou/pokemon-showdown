@@ -21568,7 +21568,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Frostbelum",
 		types: ["Psychic", "Ice"],
 		genderRatio: { M: 0.75, F: 0.25 },
-		baseStats: { hp: 100, atk: 100, def: 100, spa: 100, spd: 100, spe: 100 },
+		baseStats: { hp: 51, atk: 46, def: 108, spa: 130, spd: 68, spe: 72 },
 		abilities: { 0: "Mega Mind", 1: "Telepathy", H: "Neuroforce"},
 		heightm: 1.55,
 		weightkg: 60,
