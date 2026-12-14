@@ -288,6 +288,85 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			confide: ["9M"],
 		}
 	},
+	faumimir:{
+		learnset:{
+		//BUG
+		bugbite: ["9M"],
+		infestation: ["9M"],
+		skittersmack: ["9M"],
+		leechlife: ["9M"],
+		//DARK
+		crunch: ["9M"],
+		bite: ["9M"],
+		jawlock: ["9M"],
+		//Electric
+		thunder: ["9M"],
+		thunderbolt: ["9M"],
+		//Fighting
+		bodypress: ["9M"],
+		//Fire
+		willowisp: ["9M"],
+		//FLYING
+		featherdance: ["9M"],
+		//GHOST
+		peekaboo: ["9M"],
+		spite: ["9M"],
+		shadowball: ["9M"],
+		poltergeist: ["9M"],
+		nightshade: ["9M"],
+		nightmare: ["9M"],
+		hex: ["9M"],
+		grudge: ["9M"],
+		trickortreat: ["9M"],
+		destinybond: ["9M"],
+		curse: ["9M"],
+		astonish: ["9M"],
+		//GRASS
+		strengthsap: ["9M"],
+		gigadrain: ["9M"],
+		sleeppowder: ["9M"],
+		//GROUND
+		sandattack: ["9M"],
+		//rock
+		sandstorm: ["9M"],
+		//STEEL
+		heavyslam: ["9M"],
+		//PSYCHIC
+		trick: ["9M"],
+		calmmind: ["9M"],
+		psychic: ["9M"],
+		magicroom: ["9M"],
+		magicpowder: ["9M"],
+		healpulse: ["9M"],
+		//NORMAL
+		yawn: ["9M"],
+		hyperbeam: ["9M"],
+		bodyslam: ["9M"],
+		swallow: ["9M"],
+		wrap: ["9M"],
+		stockpile: ["9M"],
+		spitup: ["9M"],
+		slackoff: ["9M"],
+		hypnosis: ["9M"],
+		mimic: ["9M"],
+		confide: ["9M"],
+		helpinghand: ["9M"],
+		healbell: ["9M"],
+		sing: ["9M"],
+		//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+		}
+	},
+	
 	tongshi:{
 		learnset:{
 			//Bug
