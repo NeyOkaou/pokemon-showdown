@@ -314,6 +314,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 		shadowball: ["9M"],
 		poltergeist: ["9M"],
 		nightshade: ["9M"],
+		shadowsneak: ["9M"],
 		nightmare: ["9M"],
 		hex: ["9M"],
 		grudge: ["9M"],
