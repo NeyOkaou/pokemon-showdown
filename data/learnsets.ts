@@ -11665,12 +11665,34 @@ woopeel:{
 			batonpass: ["9M"],
 		}
 	},
+
+	merachan: {
+		learnset: {
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"],
+		}
+	},
+
 	meragaz: {
 		learnset: {
 			//FIRE
 			fireblast: ["9M"],
-			fierydance: ["9M"],
 			firepunch: ["9M"],
+			searingshot: ["9M"],
+			firepledge: ["9M"],
+			inferno: ["9M"],
+			incinerate: ["9M"],
 			flamecharge: ["9M"],
 			flamethrower: ["9M"],
 			overheat: ["9M"],
@@ -11682,12 +11704,16 @@ woopeel:{
 			flamewheel: ["9M"],
 			sunnyday: ["9M"],
 			beautemps: ["9M"],
+			blastburn: ["9M"],
+			burnup: ["9M"],
+			firefang: ["9M"],
 			//POISON
 			clearsmog: ["9M"],
 			poisongas: ["9M"],
 			smog: ["9M"],
 			corrosivegas: ["9M"],
-			poisontail: ["9M"],
+			venomdrench: ["9M"],
+			toxik: ["9M"],
 			sludge: ["9M"],
 			sludgebomb: ["9M"],
 			//DARK
@@ -11700,32 +11726,30 @@ woopeel:{
 			snatch: ["9M"],
 			knockoff: ["9M"],
 			nastyplot: ["9M"],
+			punishment: ["9M"],
+			thief: ["9M"],
 			//FAIRY
 			babydolleyes: ["9M"],
-			dazzlinggleam: ["9M"],
-			strangesteam: ["9M"],
-			fairywind: ["9M"],
+			//FIGHTING
+			brickbreak: ["9M"],
+			focuspunch: ["9M"],
 			//BUG
-			uturn: ["9M"],
-			healorder: ["9M"],
 			defendorder: ["9M"],
 			//GHOST
 			astonish: ["9M"],
 			peekaboo: ["9M"],
 			shadowball: ["9M"],
-			hex: ["9M"],
-			shadowsneak: ["9M"],
-			ominouswind: ["9M"],
 			trickortreat: ["9M"],
 			//FLYING
 			tailwind: ["9M"],
 			acrobatics: ["9M"],
 			defog: ["9M"],
-			//GRASS
-			cottonguard: ["9M"],
 			//NORMAL
 			smokescreen: ["9M"],
 			followme: ["9M"],
+			fakeout: ["9M"],
+			explosion: ["9M"],
+			scratch: ["9M"],
 			encore: ["9M"],
 			swift: ["9M"],
 			hyperbeam: ["9M"],
@@ -11741,6 +11765,8 @@ woopeel:{
 			metronome: ["9M"],
 			safeguard: ["9M"],
 			tickle: ["9M"],
+			//PSYCHIC
+			agility: ["9M"],
 			//general moves
 			protect: ["9M"],
 			frustration: ["9M"],
