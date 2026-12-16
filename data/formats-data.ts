@@ -422,7 +422,9 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "LC",
 	},
 	meragaz: {
-		tier: "Illegal"
+		tier: "OU",
+		doublesTier: "DOU",
+		natDexTier: "OU",
 	},
 	putraven: {
 		tier: "LC",
