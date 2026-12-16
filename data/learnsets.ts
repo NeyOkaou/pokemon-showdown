@@ -11713,7 +11713,7 @@ woopeel:{
 			smog: ["9M"],
 			corrosivegas: ["9M"],
 			venomdrench: ["9M"],
-			toxik: ["9M"],
+			toxic: ["9M"],
 			sludge: ["9M"],
 			sludgebomb: ["9M"],
 			//DARK
