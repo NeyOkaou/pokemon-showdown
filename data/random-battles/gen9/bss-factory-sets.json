@@ -701,6 +701,211 @@
         }
       ]
     },
+    "ohhaerk": {
+      "weight": 50,
+      "sets": [
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Gunk Shot"],
+                ["Drain Punch"],
+                ["Knock Off"],
+                ["Ice Punch"]
+            ],
+            "item": ["Choice Band"],
+            "nature": "Adamant",
+            "evs": {"hp": 252, "atk": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Sludge Bomb","Sludge Wave","Poison Jab","Gunk Shot"],
+                ["Fire Blast","Brick Break","Drain Punch"],
+                ["Knock Off"],
+                ["Apple Acid"]
+            ],
+            "item": ["Assault Vest"],
+            "nature": "Sassy",
+            "evs": {"hp": 252, "spd": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Sludge Bomb","Sludge Wave","Poison Jab","Gunk Shot"],
+                ["Fire Blast","Brick Break","Drain Punch"],
+                ["Knock Off"],
+                ["Apple Acid"]
+            ],
+            "item": ["Assault Vest"],
+            "nature": "Relaxed",
+            "evs": {"hp": 252, "def": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Clear Smog"],
+                ["Protect"],
+                ["Knock Off"],
+                ["Toxic"]
+            ],
+            "item": ["Black Sludge"],
+            "nature": "Sassy",
+            "evs": {"hp": 252, "spd": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Clear Smog"],
+                ["Protect"],
+                ["Knock Off"],
+                ["Toxic"]
+            ],
+            "item": ["Black Sludge"],
+            "nature": "Relaxed",
+            "evs": {"hp": 252, "def": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Seismic Toss"],
+                ["Sleep Talk"],
+                ["Rest"],
+                ["Toxic"]
+            ],
+            "item": ["Chesto Berry"],
+            "nature": "Sassy",
+            "evs": {"hp": 252, "spd": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        },
+        {
+            "species": "Ohhaerk",
+            "weight": 10,
+            "moves": [
+                ["Seismic Toss"],
+                ["Sleep Talk"],
+                ["Rest"],
+                ["Toxic"]
+            ],
+            "item": ["Chesto Berry"],
+            "nature": "Bold",
+            "evs": {"hp": 252, "def": 252 , "spd": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Unaware"]
+        }
+      ]
+    },
+    "meragaz": {
+      "weight": 50,
+      "sets": [
+        {
+            "species": "Meragaz",
+            "weight": 20,
+            "moves": [
+                ["Nasty Plot"],
+                ["Searing Shot"],
+                ["Sludge Bomb"],
+                ["Dark Pulse"]
+            ],
+            "item": ["Air Balloon"],
+            "nature": "Modest",
+            "evs": {"spa": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        },
+        {
+            "species": "Meragaz",
+            "weight": 10,
+            "moves": [
+                ["Knock Off"],
+                ["Overheat","Searing Shot","Fire Blast"],
+                ["Sludge Bomb"],
+                ["Beau Temps","Encore","Taunt","Toxic","Will-O-Wisp"]
+            ],
+            "item": ["Air Balloon","Heavy-Duty Boots"],
+            "nature": "Modest",
+            "evs": {"spa": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        },
+        {
+            "species": "Meragaz",
+            "weight": 10,
+            "moves": [
+                ["Knock Off"],
+                ["Overheat","Searing Shot","Fire Blast"],
+                ["Sludge Bomb"],
+                ["Beau Temps","Encore","Taunt","Toxic","Will-O-Wisp"]
+            ],
+            "item": ["Air Balloon","Heavy-Duty Boots"],
+            "nature": "Sassy",
+            "evs": {"spd": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        },
+        {
+            "species": "Meragaz",
+            "weight": 20,
+            "moves": [
+                ["Searing Shot"],
+                ["Toxic","Will-O-Wisp"],
+                ["Defog"],
+                ["Beau Temps"]
+            ],
+            "item": ["Heavy-Duty Boots"],
+            "nature": "Calm",
+            "evs": {"spd": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        },
+        {
+            "species": "Meragaz",
+            "weight": 20,
+            "moves": [
+                ["Searing Shot"],
+                ["Protect"],
+                ["Wish"],
+                ["Beau Temps"]
+            ],
+            "item": ["Heavy-Duty Boots"],
+            "nature": "Calm",
+            "evs": {"spd": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        },
+        {
+            "species": "Meragaz",
+            "weight": 10,
+            "moves": [
+                ["Searing Shot"],
+                ["Sludge Bomb"],
+                ["Dark Pulpse","Switcheroo"],
+                ["Beau Temps"]
+            ],
+            "item": ["Choice Specs"],
+            "nature": "Modest",
+            "evs": {"spa": 252, "hp": 252 , "def": 4 },
+            "teraType": ["Fairy"],
+            "ability": ["Neutralizing Gas"]
+        }
+      ]
+    },
     "daemonix": {
       "weight": 15,
       "sets": [
@@ -1042,7 +1247,7 @@
             "moves": [
                 ["Psychic Noise"],
                 ["Strength Sap"],
-                ["Toxik","Defog"],
+                ["Toxic","Defog"],
                 ["Knock Off"]
             ],
             "item": ["Heavy-Duty Boots"],
