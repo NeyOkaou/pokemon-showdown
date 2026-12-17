@@ -3751,7 +3751,7 @@
               "species": "Horrifeel",
               "weight": 20,
               "moves": [
-                  ["Fishious Rend","Water Fall","Liquidation"],
+                  ["Water Fall","Liquidation","Wave Crash"],
                   ["Dragon Dance","Coil"],
                   ["Thunder Fang","Wild Charge"],
                   ["Aqua Jet","Taunt"]
@@ -3797,7 +3797,7 @@
               "weight": 10,
               "moves": [
                   ["Ice Fang","Crunch"],
-                  ["Fishious Rend"],
+                  ["Liquidation","Wave Crash"],
                   ["Thunder Fang","Wild Charge"],
                   ["Aqua Jet","Flip Turn"]
               ],
@@ -3812,7 +3812,7 @@
               "weight": 10,
               "moves": [
                   ["Ice Fang","Crunch"],
-                  ["Liquidation"],
+                  ["Liquidation","Wave Crash"],
                   ["Thunder Fang","Wild Charge"],
                   ["Aqua Jet","Flip Turn"]
               ],
