@@ -20974,6 +20974,8 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		weightkg: 124,
 		color: "Pink",
 		eggGroups: ["Grass"],
+		otherFormes: ["Shroomalice-Mega"],
+		formeOrder: ["Shroomalice", "Shroomalice-Mega"],
 	},
 	jamush: {
 		num: -5081,
@@ -21864,5 +21866,19 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		weightkg: 103,
 		color: "Red",
 		eggGroups: ["Amorphous"],
+	},
+	shroomalicemega: {
+		num: 285,
+		name: "Shroomalice-Mega",
+		baseSpecies: "Shroomalice",
+		forme: "Mega",
+		types: ["Psychic"],
+		baseStats: { hp: 95, atk: 25, def: 115, spa: 175, spd: 145, spe: 30 },
+		abilities: { 0: "Psychic Surge" },
+		heightm: 1.74,
+		weightkg: 124,
+		color: "White",
+		eggGroups: ["Grass"],
+		requiredItem: "Shroomalite",
 	},
 };

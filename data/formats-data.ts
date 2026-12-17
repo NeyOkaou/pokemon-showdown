@@ -327,6 +327,11 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		doublesTier: "DOU",
 		natDexTier: "RU",
 	},
+	shroomalicemega: {
+		isNonstandard: "CAP",
+		tier: "CAP",
+		natDexTier: "OU",
+	},
 	jamush: {
 		tier: "LC",
 	},

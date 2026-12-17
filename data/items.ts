@@ -7751,4 +7751,17 @@ export const Items: import('../sim/dex-items').ItemDataTable = {
 	// 	num: -485,
 	// 	gen: 9,
 	// },
+	shroomalite: {
+		name: "Shroomalite",
+		spritenum: 621,
+		megaStone: "Shroomalice-Mega",
+		megaEvolves: "Shroomalice",
+		itemUser: ["Shroomalice"],
+		onTakeItem(item, source) {
+			if (item.megaEvolves === source.baseSpecies.baseSpecies) return false;
+			return true;
+		},
+		num: 757,
+		gen: 9,
+	},
 };
