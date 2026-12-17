@@ -1570,6 +1570,21 @@
             "species": "Blobuster",
             "weight": 20,
             "moves": [
+                ["Poison Jab"],
+                ["Toxic"],
+                ["Leech Seed"],
+                ["Endeavor"]
+            ],
+            "item": ["Black Sludge"],
+            "nature": "Careful",
+            "evs": {"hp": 252, "spd": 164 , "atk": 92 },
+            "teraType": ["Fairy"],
+            "ability": ["Regenerator"]
+        },
+        {
+            "species": "Blobuster",
+            "weight": 20,
+            "moves": [
                 ["Stuff Cheeks"],
                 ["Fire Punch"],
                 ["Gunk Shot"],

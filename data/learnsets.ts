@@ -325,6 +325,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 		astonish: ["9M"],
 		//GRASS
 		strengthsap: ["9M"],
+		cottonguard: ["9M"],
 		gigadrain: ["9M"],
 		sleeppowder: ["9M"],
 		//GROUND
@@ -10315,7 +10316,6 @@ woopeel:{
 			energyball: ["9M"],
 			razorleaf: ["9M"],
 			bulletseed: ["9M"],
-			cottonguard: ["9M"],
 			grassknot: ["9M"],
 			grasswhistle: ["9M"],
 			leafstorm: ["9M"],

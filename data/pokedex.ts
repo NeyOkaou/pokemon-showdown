@@ -21861,7 +21861,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Ghost"],
 		gender: "N",
 		baseStats: { hp: 55, atk: 110, def: 70, spa: 100, spd: 70, spe: 85 },
-		abilities: { 0:"Comatose", 1:"Bad Dreams", H: "Arena Trap"},
+		abilities: { 0:"Comatose", 1:"Bad Dreams", H: "Magic Bounce"},
 		heightm: 175,
 		weightkg: 103,
 		color: "Red",
