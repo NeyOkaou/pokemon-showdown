@@ -436,7 +436,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	appleacid: {
 		num: 787,
 		accuracy: 100,
-		basePower: 80,
+		basePower: 90,
 		category: "Special",
 		name: "Apple Acid",
 		pp: 10,
@@ -1659,7 +1659,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePowerCallback(pokemon, target, move) {
 			if (target.newlySwitched || this.queue.willMove(target)) {
 				this.debug('Bolt Beak damage boost');
-				return move.basePower * 1.3;
+				return move.basePower * 2;
 			}
 			this.debug('Bolt Beak NOT boosted');
 			return move.basePower;
@@ -5701,7 +5701,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		basePowerCallback(pokemon, target, move) {
 			if (target.newlySwitched || this.queue.willMove(target)) {
 				this.debug('Fishious Rend damage boost');
-				return move.basePower * 1.3;
+				return move.basePower * 2;
 			}
 			this.debug('Fishious Rend NOT boosted');
 			return move.basePower;
@@ -22360,7 +22360,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	peekaboo: {
 		num: -570,
 		accuracy: 100,
-		basePower: 40,
+		basePower: 30,
 		category: "Special",
 		name: "Peek-A-Boo",
 		pp: 10,

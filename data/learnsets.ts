@@ -5932,7 +5932,6 @@ woopeel:{
 				hydropump: ["9M"],
 				hydrocannon: ["9M"],
 				flipturn: ["9M"],
-				fishiousrend: ["9M"],
 				dive: ["9M"],
 				chillingwater: ["9M"],
 				bubblebeam: ["9M"],
