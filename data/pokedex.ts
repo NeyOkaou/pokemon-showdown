@@ -21868,7 +21868,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Amorphous"],
 	},
 	shroomalicemega: {
-		num: 285,
+		num: -5080,
 		name: "Shroomalice-Mega",
 		baseSpecies: "Shroomalice",
 		forme: "Mega",
