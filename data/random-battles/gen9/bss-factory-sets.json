@@ -145,7 +145,7 @@
               "nature": "Jolly",
               "evs": {"atk": 252, "spe": 252, "spa": 4},
               "teraType": ["Fairy", "Water"],
-              "ability": ["Mold Breaker"]
+              "ability": ["Dragon's Maw"]
           },
           {
               "species": "Cockalypse",
@@ -160,7 +160,7 @@
               "nature": "Timid",
               "evs": {"spa": 252, "spe": 252, "def": 4},
               "teraType": ["Fairy", "Water"],
-              "ability": ["Mold Breaker"]
+              "ability": ["Dragon's Maw"]
           },
           {
               "species": "Cockalypse",
@@ -175,7 +175,7 @@
               "nature": "Rash",
               "evs": {"hp": 248, "spa": 252, "spd": 8},
               "teraType": ["Fairy", "Water"],
-              "ability": ["Mold Breaker"]
+              "ability": ["Dragon's Maw"]
           }
       ]
   },
