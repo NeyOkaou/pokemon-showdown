@@ -8559,7 +8559,6 @@ woopeel:{
 			confuseray: ["9M"],
 
 			//ice
-			brainfreeze: ["9M"],
 			//psychic
 			agility: ["9M"],
 			calmmind: ["9M"],
