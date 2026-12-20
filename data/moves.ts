@@ -22838,4 +22838,17 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Grass",
 	},
+	directionko: {
+		num: -398,
+		accuracy: 100,
+		basePower: 160,
+		category: "Physical",
+		name: "Direction K.O",
+		pp: 5,
+		priority: 0,
+		flags: { protect: 1, mirror: 1, metronome: 1, cantusetwice: 1 },
+		secondary: null,
+		target: "normal",
+		type: "Fighting",
+	},
 };
