@@ -73,7 +73,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	{
 		name: "[Gen 9] OU",
 		mod: 'gen9',
-		ruleset: ['Standard', 'Evasion Abilities Clause', 'Sleep Clause Mod', 'Terastal Clause'],
+		ruleset: ['Standard', 'Evasion Abilities Clause', 'Terastal Clause'],
 		banlist: ['pokemontag:illegal','Uber', 'AG', 'Arena Trap', 'Moody', 'Shadow Tag', 'King\'s Rock', 'Razor Fang', 'Baton Pass', 'Last Respects'],
 	},
 	{
