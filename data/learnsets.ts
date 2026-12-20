@@ -11664,6 +11664,44 @@ woopeel:{
 		}
 	},
 
+	colbouee: {
+		learnset: {
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"],
+		}
+	},
+
+	coupanno: {
+		learnset: {
+			//Fighting
+			directionko: ["9M"],
+			//general moves
+			protect: ["9M"],
+			frustration: ["9M"],
+			doubleteam: ["9M"],
+			facade: ["9M"],
+			rest: ["9M"],
+			attract: ["9M"],
+			round: ["9M"],
+			swagger: ["9M"],
+			sleeptalk: ["9M"],
+			substitute: ["9M"],
+			confide: ["9M"],
+			batonpass: ["9M"],
+		}
+	},
+
 	merachan: {
 		learnset: {
 			//general moves
