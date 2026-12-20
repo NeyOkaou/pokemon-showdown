@@ -528,6 +528,12 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	frostbelum: {
 		tier: "Illegal",
 	},
+	coupanno: {
+			tier: "Illegal",
+	},
+	colbouee: {
+			tier: "Illegal",
+	},
 	"permalun": {
 		tier: "Illegal",
 	},
