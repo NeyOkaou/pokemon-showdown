@@ -11684,6 +11684,57 @@ woopeel:{
 
 	coupanno: {
 		learnset: {
+			//BUG
+			uturn: ["9M"],
+			//Electric
+			thunder: ["9M"],
+			thunderbolt: ["9M"],
+			thunderpunch: ["9M"],
+			brickbreak: ["9M"],
+			counter: ["9M"],
+			detect: ["9M"],
+			doublekick: ["9M"],
+			hammerharm: ["9M"],
+			lowkick: ["9M"],
+			lowseep: ["9M"],
+			poweruppunch: ["9M"],
+			rocksmash: ["9M"],
+			seismictoss: ["9M"],
+			strength: ["9M"],
+			//FIRE
+			firepunch: ["9M"],
+			sunnyday: ["9M"],
+			//FLYING
+			acrobatics: ["9M"],
+			//NORMAL
+			wish: ["9M"],
+			workup: ["9M"],
+			safeguard: ["9M"],
+			fakeout: ["9M"],
+			followme: ["9M"],
+			helpinghand: ["9M"],
+			recycle: ["9M"],
+			mefirst: ["9M"],
+			luckychant: ["9M"],
+			focusenergy: ["9M"],
+			endure: ["9M"],
+			barrage: ["9M"],
+			block: ["9M"],
+			cometpunch: ["9M"],
+			megapunch: ["9M"],
+			whirlwind: ["9M"],
+			bodyslam: ["9M"],
+			hyperbeam: ["9M"],
+			endeavor: ["9M"],
+			//ROCK
+			rocktomb: ["9M"],
+			rockslide: ["9M"],
+			rockclimb: ["9M"],
+			smackdown: ["9M"],
+			//STEEL
+			meteormash: ["9M"],
+			//ICE
+			icepunch: ["9M"],
 			//Fighting
 			directionko: ["9M"],
 			//general moves
