@@ -21887,7 +21887,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		types: ["Water","Psychic"],
 		genderRatio: { M: 0.50, F: 0.50 },
 		baseStats: { hp: 65, atk: 50, def: 85, spa: 124, spd: 105, spe: 71 },
-		abilities: { 0: "Rain Dish", 1:"Unburden", S:"Levitate", H:"Magic Guard" },
+		abilities: { 0: "Rain Dish", 1:"Unburden", S:"Levitate", H:"Magic Bounce" },
 		heightm: 1.30,
 		weightkg: 28,
 		color: "Yellow",
