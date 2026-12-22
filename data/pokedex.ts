@@ -20312,6 +20312,8 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "White",
 		evos: ["Achaethena", "Beelzeros"],
 		eggGroups: ["Human-Like", "Fairy"],
+		cosmeticFormes: ["Darkstalker-Dae"],
+		formeOrder: ["Daemonix", "Darkstalker-Dae"],
 		gen: 9,
 	},
 	achaethena: {
