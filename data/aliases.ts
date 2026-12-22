@@ -693,6 +693,7 @@ export const Aliases: import('../sim/dex').AliasesTable = {
 	gastrodonw: "Gastrodon",
 	gastrodonwest: "Gastrodon",
 	gastrodonwestsea: "Gastrodon",
+	daemonixdarkstalker: "Daemonix",
 	miniorred: "Minior",
 	miniororange: "Minior",
 	minioryellow: "Minior",
