@@ -1220,6 +1220,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			sweetscent: ["9L1"],
 			raindance: ["9L1"],
 			dracometeor: ["9L1"],
+			leafstorm: ["9L1"],
 			snaptrap: ["9L1"],
 			chloroblast: ["9M"],
 			leafage: ["9L1"],
