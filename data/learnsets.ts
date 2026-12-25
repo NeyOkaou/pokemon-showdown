@@ -8633,7 +8633,12 @@ woopeel:{
 			confuseray: ["9M"],
 			//ice
 			brainfreeze: ["9M"],
-
+			blizzard: ["9M"],
+			icebeam: ["9M"],
+			icywind: ["9M"],
+			engelure: ["9M"],
+			snowscape: ["9M"],
+			aurorabeam: ["9M"],
 			//psychic
 			agility: ["9M"],
 			calmmind: ["9M"],

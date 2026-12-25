@@ -21807,7 +21807,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Human-Like"],
 	},
 	kumatora: {
-		num: -5142,
+		num: -5143,
 		name: "Kumatora",
 		types: ["Ice","Electric"],
 		genderRatio: { M: 0.125, F: 0.875 },
@@ -21819,7 +21819,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Field"],
 	},
 	glamocles: {
-		num: -5143,
+		num: -5144,
 		name: "Glamocle\u0300s",
 		types: ["Ice", "Fighting"],
 		gender: "M",
@@ -21834,7 +21834,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Human-Like", "Fairy"],
 	},
 	permalun: {
-		num: -5144,
+		num: -5145,
 		name: "Permal'un",
 		types: ["Ground", "Ghost"],
 		genderRatio: { M: 0.25, F: 0.75 },
@@ -21846,7 +21846,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Field","Fairy"],
 	},
 	makandido: {
-		num: -5145,
+		num: -5146,
 		name: "Makandido",
 		types: ["Water", "Ghost"],
 		genderRatio: { M: 0.25, F: 0.75 },
@@ -21858,7 +21858,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Water 1"],
 	},
 	faumimir: {
-		num: -5146,
+		num: -5147,
 		name: "Faumimir",
 		types: ["Ghost"],
 		gender: "N",
@@ -21884,7 +21884,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		requiredItem: "Shroomalite",
 	},
 	colbouee: {
-		num: -5081,
+		num: -5148,
 		name: "Colboue\u0301e",
 		types: ["Water","Psychic"],
 		genderRatio: { M: 0.50, F: 0.50 },
@@ -21896,7 +21896,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Water 1","Flying"],
 	},
 	coupanno: {
-		num: -5082,
+		num: -5149,
 		name: "Coupanno",
 		types: ["Fighting"],
 		genderRatio: { M: 0.50, F: 0.50 },
