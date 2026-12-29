@@ -410,11 +410,11 @@
         }
       ]
   },
-    "invocamon": {
+    "dragomon": {
       "weight": 35,
       "sets": [
         {
-            "species": "Invocamon",
+            "species": "Dragomon",
             "weight": 20,
             "moves": [      
                 ["Dragon Rush,","Draco Meteor"],
@@ -429,7 +429,7 @@
             "ability": ["No Guard"]
         },
         {
-            "species": "Invocamon",
+            "species": "Dragomon",
             "weight": 20,
             "moves": [
                 ["Dragon Rush"],
@@ -444,7 +444,7 @@
             "ability": ["No Guard"]
         },
         {
-            "species": "Invocamon",
+            "species": "Dragomon",
             "weight": 20,
             "moves": [
                 ["Dragon Rush","Draco Meteor"],
@@ -459,7 +459,7 @@
             "ability": ["No Guard"]
         },
         {
-            "species": "Invocamon",
+            "species": "Dragomon",
             "weight": 20,
             "moves": [
                 ["Dragon Rush"],

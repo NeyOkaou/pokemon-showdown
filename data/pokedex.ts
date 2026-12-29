@@ -21907,4 +21907,17 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "Green",
 		eggGroups: ["Human-Like"],
 	},
+	dragomon: {
+		num: -5150,
+		name: "Dragomon",
+		types: ["Dragon", "Flying"],
+		genderRatio: { M: 0.3, F: 0.7 },
+		baseStats: { hp: 80, atk: 115, def: 75, spa: 95, spd: 75, spe: 115 },
+		abilities: { 0: "Pressure", 1: "No Guard" , H: "Magic Guard" },
+		heightm: 2.50,
+		weightkg: 150,
+		color: "White",
+		eggGroups: ["Monster", "Dragon"],
+		gen: 9,
+	},
 };
