@@ -2499,6 +2499,10 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Gigaton Hammer",
 		shortDesc: "Cannot be selected the turn after it's used.",
 	},
+	directionko: {
+		name: "Direction K.O",
+		shortDesc: "Cannot be selected the turn after it's used.",
+	},
 	gigavolthavoc: {
 		name: "Gigavolt Havoc",
 		shortDesc: "Power is equal to the base move's Z-Power.",
@@ -7771,10 +7775,5 @@ export const MovesText: { [id: IDEntry]: MoveText } = {
 		name: "Mud Dance",
 		desc: "The user dances gracefully, spreading mud everywhere on the field. For 5 turns, all Electric-type attacks used by any active Pokemon have their power multiplied by 0.33. Fails if this effect is already active.",
 		shortDesc: "For 5 turns, Electric-type attacks have 1/3 power.",
-	},
-	breakdance: {
-		name: "Break Dance",
-		desc: "For the next 3 turns, dance-based moves have their damage increased by 30%.",
-		shortDesc: "Powers up dance moves for 3 turns.",
 	},
 };

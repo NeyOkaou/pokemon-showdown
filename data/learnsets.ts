@@ -11873,7 +11873,6 @@ woopeel:{
 			upperhand: ["9M"],
 			coaching: ["9M"],
 			quickguard: ["9M"],
-			triplekick: ["9M"],
 			//FIRE
 			firepunch: ["9M"],
 			sunnyday: ["9M"],
@@ -11882,6 +11881,7 @@ woopeel:{
 			//Dark
 			fling: ["9M"],
 			obstruct: ["9M"],
+			
 			//NORMAL
 			wish: ["9M"],
 			workup: ["9M"],
@@ -11906,8 +11906,6 @@ woopeel:{
 			endeavor: ["9M"],
 			teeterdance: ["9M"],
 			rapidspin: ["9M"],
-			swordsdance: ["9M"],
-			revelationdance: ["9M"],
 			//ROCK
 			rocktomb: ["9M"],
 			rockslide: ["9M"],
@@ -11918,14 +11916,8 @@ woopeel:{
 			meteormash: ["9M"],
 			//ICE
 			icepunch: ["9M"],
-			icehammer: ["9M"],
-			tripleaxel: ["9M"],
-			//GRASS
-			woodhammer: ["9M"],
-			//WATER
-			aquastep: ["9M"],
 			//Sig
-			breakdance: ["9M"],
+			directionko: ["9M"],
 			//general moves
 			protect: ["9M"],
 			frustration: ["9M"],

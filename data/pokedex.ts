@@ -21900,7 +21900,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		name: "Coupanno",
 		types: ["Fighting"],
 		genderRatio: { M: 0.50, F: 0.50 },
-		baseStats: { hp: 65, atk: 85, def: 103, spa: 34, spd: 94, spe: 83 },
+		baseStats: { hp: 65, atk: 76, def: 105, spa: 34, spd: 92, spe: 83 },
 		abilities: { 0: "Heavy Hitter", 1: "Scrappy", H: "Dancer" },
 		heightm: 1.32,
 		weightkg: 42,
