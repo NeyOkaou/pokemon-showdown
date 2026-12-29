@@ -190,7 +190,7 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 		alreadyStarted: "  [POKEMON] is already paralyzed!",
 		end: "  [POKEMON] was cured of paralysis!",
 		endFromItem: "  [POKEMON]'s [ITEM] cured its paralysis!",
-		cant: "[POKEMON] is paralyzed! It can't move!",
+		cant: "[POKEMON] couldn't move!",
 	},
 	psn: {
 		start: "  [POKEMON] was poisoned!",
@@ -209,11 +209,11 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 	},
 	slp: {
 		start: "  [POKEMON] fell asleep!",
-		startFromRest: "  [POKEMON] slept and became healthy!",
+		startFromRest: "  [POKEMON] is taking a nap!",
 		alreadyStarted: "  [POKEMON] is already asleep!",
 		end: "  [POKEMON] woke up!",
 		endFromItem: "  [POKEMON]'s [ITEM] woke it up!",
-		cant: "[POKEMON] is fast asleep.",
+		cant: "[POKEMON] is having sweet dreams.",
 	},
 
 	// misc effects
@@ -233,7 +233,7 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 		cant: "[POKEMON] flinched and couldn't move!",
 	},
 	heal: {
-		fail: "  [POKEMON]'s HP is full!",
+		fail: "  But [POKEMON]'s HP is already full!",
 	},
 	healreplacement: {
 		activate: "  [POKEMON] will restore its replacement's HP using its Z-Power!",
@@ -293,7 +293,7 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 	},
 	snowscape: {
 		weatherName: "Snow",
-		start: "  It started to snow!",
+		start: "  Snowflakes start falling!",
 		end: "  The snow stopped.",
 		upkeep: "  (The snow is falling down.)",
 	},
@@ -368,6 +368,10 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 		start: "  It created a bizarre area in which Defense and Sp. Def stats are swapped!",
 		end: "  Wonder Room wore off, and Defense and Sp. Def stats returned to normal!",
 	},
+	breakdance: {
+		start: "  The battlefield is getting groovy!",
+		end: "  The frenetic dancing stopped!",
+	}
 
 	// misc
 	crash: {

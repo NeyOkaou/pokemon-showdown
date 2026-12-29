@@ -20822,7 +20822,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		name: "Triple Axel",
 		pp: 10,
 		priority: 0,
-		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1 },
+		flags: { contact: 1, protect: 1, mirror: 1, metronome: 1, dance: 1 },
 		multihit: 3,
 		multiaccuracy: true,
 		secondary: null,
@@ -22838,17 +22838,36 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 		target: "normal",
 		type: "Grass",
 	},
-	directionko: {
+	breakdance: {
 		num: -398,
 		accuracy: 100,
-		basePower: 160,
+		basePower: 80,
 		category: "Physical",
-		name: "Direction K.O",
-		pp: 5,
+		name: "Break Dance",
+		pp: 10,
 		priority: 0,
-		flags: { protect: 1, mirror: 1, metronome: 1, cantusetwice: 1 },
+		flags: { protect: 1, mirror: 1, metronome: 1, dance: 1 },
+		pseudoWeather: 'grooving',
+		condition: {
+			duration: 3,
+			onFieldStart(field, source) {
+				this.add('-fieldstart', 'move: Break Dance', `[of] ${source}`);
+			},
+			onBasePowerPriority: 1,
+			onBasePower(basePower, attacker, defender, move) {
+				if (move.flags === 'dance') {
+					this.debug('grooving boost');
+					return this.chainModify([4096 , 1352]);
+				}
+			},
+			onFieldResidualOrder: 27,
+			onFieldResidualSubOrder: 4,
+			onFieldEnd() {
+				this.add('-fieldend', 'move: Break Dance');
+			},
+		},
 		secondary: null,
-		target: "normal",
+		target: "allAdjacentFoes",
 		type: "Fighting",
 	},
 };
