@@ -209,11 +209,11 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 	},
 	slp: {
 		start: "  [POKEMON] fell asleep!",
-		startFromRest: "  [POKEMON] slept and became healthy!",
-		alreadyStarted: "  [POKEMON] is already asleep!",
-		end: "  [POKEMON] woke up!",
+		startFromRest: "  [POKEMON] is taking a nap.",
+		alreadyStarted: "  [POKEMON] is already feeling cozy...",
+		end: "  [POKEMON] wakes up!",
 		endFromItem: "  [POKEMON]'s [ITEM] woke it up!",
-		cant: "[POKEMON] is fast asleep.",
+		cant: "[POKEMON] is having sweet dreams.",
 	},
 
 	// misc effects
@@ -293,7 +293,7 @@ export const DefaultText: { [id: IDEntry]: DefaultText } = {
 	},
 	snowscape: {
 		weatherName: "Snow",
-		start: "  It started to snow!",
+		start: "  Snowflakes start falling!",
 		end: "  The snow stopped.",
 		upkeep: "  (The snow is falling down.)",
 	},

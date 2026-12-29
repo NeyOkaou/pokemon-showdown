@@ -22841,7 +22841,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	directionko: {
 		num: -398,
 		accuracy: 100,
-		basePower: 160,
+		basePower: 145,
 		category: "Physical",
 		name: "Direction K.O",
 		pp: 5,
