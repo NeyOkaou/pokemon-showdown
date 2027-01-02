@@ -603,7 +603,7 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			//STEEL
 			irontail: ["9M"],
 			//FIRE
-			sizzlyslide: ["9M"],
+			fireblast: ["9M"],
 	//general moves
 			protect: ["9M"],
 			frustration: ["9M"],
@@ -6359,7 +6359,6 @@ woopeel:{
 				dig: ["9M"],
 				sandattack: ["9M"],
 				//ICE
-				icefang: ["9M"],
 				//PSYCHIC
 				agility: ["9M"],
 				psychicfangs: ["9M"],
