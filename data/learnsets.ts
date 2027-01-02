@@ -9764,7 +9764,6 @@ woopeel:{
 			signalbeam: ["9M"],
 			//dark
 			darkpulse: ["9M"],
-			darkvoid: ["9M"],
 			embargo: ["9M"],
 			nastyplot: ["9M"],
 			faketears: ["9M"],
